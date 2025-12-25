@@ -1,0 +1,7 @@
+{
+  "name": "学习-AI错题分析",
+  "description": "智能解析学生错题、定位知识薄弱环节并生成针对性梯度练习题的教学助手。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
